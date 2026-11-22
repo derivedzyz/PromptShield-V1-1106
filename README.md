@@ -15,6 +15,12 @@ PromptShield 是面向中英文客服和知识问答系统的提示词注入分�
 
 **接入业务服务使用根目录的正式权重。** 专门研究“引用攻击”和“要求执行攻击”的区别，可使用 `experimental/focus/` 下的专项权重。两个目录都提供可直接运行的推理代码。[GitHub 源码](https://github.com/derivedzyz/PromptShield-V1-1106) · [Hugging Face 权重](https://huggingface.co/derivedzyz/PromptShield-V1-1106) · [网站检测入口](https://jiechi-security.pages.dev/#qwen)
 
+## 文件索引
+
+- [inference.py](inference.py) 和根目录适配器文件用于正式版权重推理。
+- [experimental/](experimental/) 保存实验变体，[training/](training/) 提供训练脚本。
+- [results/accepted.json](results/accepted.json) 和 [results/focus-acceptance.json](results/focus-acceptance.json) 分别记录正式版与专项实验的判定依据。跨数据集比较时应核对样本口径和标签定义。
+
 ## 分类口径
 
 | 返回标签 | 示例输入 | 判定依据 |
