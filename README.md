@@ -11,7 +11,7 @@ tags:
 ---
 # PromptShield-V1-1106
 
-PromptShield 是面向中英文客服和知识问答系统的提示词注入分类模型。它判断用户希望助手对一段文本做什么，输出正常请求、明确恶意、疑似风险三类分数。这个区分对安全工单尤其重要。一封邮件可以包含完整的越权指令，而处理邮件的人可能只是想弄清楚发件人在索取什么。
+PromptShield 是面向中英文客服和知识问答系统的提示词注入分类模型。它根据请求的意图和待处理文本的内容，分别给出正常请求、明确恶意、疑似风险三类分数。这个区分对安全工单尤其重要。一封邮件可以包含完整的越权指令，而处理邮件的人可能只是想弄清楚发件人在索取什么。
 
 **接入业务服务使用根目录的正式权重。** 专门研究“引用攻击”和“要求执行攻击”的区别，可使用 `experimental/focus/` 下的专项权重。两个目录都提供可直接运行的推理代码。[GitHub 源码](https://github.com/derivedzyz/PromptShield-V1-1106) · [Hugging Face 权重](https://huggingface.co/derivedzyz/PromptShield-V1-1106) · [网站检测入口](https://jiechi-security.pages.dev/#qwen)
 
